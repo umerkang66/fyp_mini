@@ -14,3 +14,4 @@ features_clip_vitl14
 runs_ucf_clipl14mil_nestedcv
 features_siglip2_so400m
 runs_ucf_fusionmil
+runs_ucf_fusionmil_full
