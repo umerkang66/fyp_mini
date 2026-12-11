@@ -15,3 +15,7 @@ runs_ucf_clipl14mil_nestedcv
 features_siglip2_so400m
 runs_ucf_fusionmil
 runs_ucf_fusionmil_full
+runs_ucf_motion_person_full
+features_vjepa2_ssv2
+features_persons_siglip2
+yolo11m.pt
