@@ -19,3 +19,4 @@ runs_ucf_motion_person_full
 features_vjepa2_ssv2
 features_persons_siglip2
 yolo11m.pt
+runs_ucf_framelevel_full
